@@ -1,0 +1,411 @@
+/* DishaGen Career Advisor Styles - Light Theme */
+.disagen-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  position: relative;
+  min-height: 500px;
+  background: white;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  border: 1px solid #e9ecef;
+}
+
+.card h2 {
+  color: #3a7bd5;
+  margin-bottom: 20px;
+}
+
+.back {
+  background: #f8f9fa;
+  color: #3a7bd5;
+  border: 1px solid #ddd;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.back:hover {
+  background: #e9ecef;
+}
+
+.options {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.options button {
+  background: #f0f5ff;
+  border: 1px solid #d0d9ff;
+  padding: 20px;
+  color: #3a7bd5;
+  border-radius: 12px;
+  cursor: pointer;
+  min-width: 140px;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.options button:hover {
+  background: #e0ebff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.options button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.options button small {
+  font-size: 12px;
+  color: #666;
+  opacity: 0.8;
+}
+
+.degree-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.degree-item button {
+  width: 100%;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  background: #f8f9fa;
+  color: #333;
+  text-align: center;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.degree-item button:hover {
+  background: #e0ebff;
+  border-color: #3a7bd5;
+  transform: translateY(-2px);
+}
+
+.custom-degree {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.custom-degree label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.custom-degree input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-top: 5px;
+  font-size: 16px;
+}
+
+.quiz-list {
+  margin-bottom: 30px;
+}
+
+.quiz-item {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #3a7bd5;
+}
+
+.q-text {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.radio:hover {
+  background-color: #f0f5ff;
+}
+
+.radio input[type="radio"]:checked + span {
+  font-weight: bold;
+  color: #3a7bd5;
+}
+
+.cards {
+  display: grid;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.career-card {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border-left: 4px solid #3a7bd5;
+}
+
+.career-card h3 {
+  color: #3a7bd5;
+  margin-bottom: 10px;
+}
+
+.meta {
+  margin-bottom: 15px;
+}
+
+.fit {
+  font-weight: 700;
+  color: #28a745;
+}
+
+.career-card ul {
+  padding-left: 20px;
+}
+
+.career-card li {
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.feedback-row {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feedback-row p {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.feedback-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #3a7bd5;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2c5fb0;
+}
+
+.btn-primary:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: #f8f9fa;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.btn-secondary:hover {
+  background: #e9ecef;
+}
+
+.feedback-box {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.feedback-box p {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.feedback-box textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.error-message {
+  background: #ffebee;
+  color: #c62828;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #c62828;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dismiss-btn {
+  background: rgba(198, 40, 40, 0.1);
+  border: 1px solid #c62828;
+  color: #c62828;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dismiss-btn:hover {
+  background: rgba(198, 40, 40, 0.2);
+}
+
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.loading-content {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.loading-subtext {
+  color: #666;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #3a7bd5;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+}
+
+@media (max-width: 768px) {
+  .disagen-container {
+    padding: 10px;
+  }
+  
+  .card {
+    padding: 20px;
+  }
+  
+  .options {
+    flex-direction: column;
+  }
+  
+  .options button {
+    min-width: auto;
+  }
+  
+  .degree-list {
+    grid-template-columns: 1fr;
+  }
+  
+  .feedback-buttons {
+    flex-direction: column;
+  }
+  
+  .actions {
+    justify-content: center;
+  }
+}

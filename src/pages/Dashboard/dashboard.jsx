@@ -5,7 +5,7 @@ import './dashboard.css';
 const Dashboard = () => {
   // State for user data, recommendations, skills, etc.
   const [user, setUser] = useState({
-    name: 'Rahul Sharma',
+    name: 'Mohit Nagarkar',
     completion: 75,
   });
 
@@ -118,7 +118,7 @@ const Dashboard = () => {
         <section className="modules-section">
           <h2 className="section-title">Start Your Journey</h2>
           <div className="modules-grid">
-            <Link to="/career" className="module-card">
+            <Link to="/StageSelection" className="module-card">
               <span className="module-icon">🎯</span>
               <h3>Career Advisor</h3>
               <p>Get personalized guidance and market-driven career paths.</p>
